@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rupali Ghatale | Python Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #121829;
+      --card-2: #1a2238;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --accent-2: #34d399;
+      --border: #24304a;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0b0f19, #111827);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 0 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #121829, #1f2937);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+      margin-bottom: 30px;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .hero-text h2 {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-bottom: 15px;
+      font-weight: normal;
+    }
+
+    .hero-text p {
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .contact {
+      text-align: right;
+    }
+
+    .contact p,
+    .contact a {
+      color: var(--text);
+      text-decoration: none;
+      display: block;
+      margin: 6px 0;
+    }
+
+    .contact a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      background: rgba(18, 24, 41, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+      color: var(--accent-2);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .item {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .item h4 {
+      color: #ffffff;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .item p,
+    .item li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill-tag {
+      background: #1e293b;
+      color: #dbeafe;
+      border: 1px solid #334155;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .project {
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 14px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+    }
+
+    .project:last-child {
+      margin-bottom: 0;
+    }
+
+    .project h4 {
+      color: #ffffff;
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+
+    .project .tech {
+      color: var(--accent);
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .cert-list,
+    .soft-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .badge {
+      background: #0f172a;
+      border: 1px solid #334155;
+      color: #cbd5e1;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .contact {
+        text-align: left;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-text h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="hero">
+        <div class="hero-text">
+          <h1>Rupali Ghatale</h1>
+          <h2>Aspiring Python Developer | Data Analyst</h2>
+          <p>
+            Aspiring Python Developer with hands-on experience in Python, EDA, Data Cleaning,
+            Machine Learning, MySQL, Excel, and Power BI. Skilled in data analysis, visualization,
+            and database management using Pandas, NumPy, Matplotlib, and Seaborn. Eager to contribute
+            technical and analytical skills in a challenging role while growing as a software and data professional.
+          </p>
+        </div>
+        <div class="contact">
+          <p>📞 +91 9322940581</p>
+          <p>📍 Mumbai, India</p>
+          <a href="[linkedin.com](https://linkedin.com/in/rupali-ghatale)" target="_blank">🔗 linkedin.com/in/rupali-ghatale</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h3>Education</h3>
+      <div class="grid-2">
+        <div class="item">
+          <h4>B.E. in Electronics and Telecommunication</h4>
+          <p>Prof. Ram Meghe Institute of Technology and Research, Badnera</p>
+          <p><strong>CGPA:</strong> 7.31</p>
+        </div>
+        <div class="item">
+          <h4>Higher Secondary Certificate (HSC)</h4>
+          <p>Adarsh Junior College, Daryapur</p>
+          <p><strong>Score:</strong> 85%</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3>Technical Skills</h3>
+      <div class="skills">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">Power BI</span>
+        <span class="skill-tag">Microsoft Excel</span>
+        <span class="skill-tag">Pandas</span>
+        <span class="skill-tag">NumPy</span>
+        <span class="skill-tag">Matplotlib</span>
+        <span class="skill-tag">Seaborn</span>
+        <span class="skill-tag">Scikit-learn</span>
+        <span class="skill-tag">EDA</span>
+        <span class="skill-tag">Data Cleaning</span>
+        <span class="skill-tag">ETL</span>
+        <span class="skill-tag">Statistical Analysis</span>
+        <span class="skill-tag">Data Modeling</span>
+        <span class="skill-tag">DAX</span>
+        <span class="skill-tag">TensorFlow</span>
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span>
+        <span class="skill-tag">CI/CD</span>
+      </div>
+    </section>
+
+    <section>
+      <h3>Projects</h3>
+
+      <div class="project">
+        <h4>Restaurant Management System</h4>
+        <span class="tech">MySQL</span>
+        <ul>
+          <li>Developed a Restaurant Management System for order, customer, and billing management.</li>
+          <li>Designed normalized database tables and established relationships using primary and foreign keys.</li>
+          <li>Wrote SQL queries, joins, and CRUD operations to manage restaurant data and generate reports efficiently.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h4>Netflix Movies and TV Shows Analysis</h4>
+        <span class="tech">Python, Pandas, Matplotlib, Seaborn, EDA</span>
+        <ul>
+          <li>Conducted exploratory data analysis on Netflix Movies and TV Shows dataset.</li>
+          <li>Performed data cleaning, feature engineering, and visualization to uncover trends and audience preferences.</li>
+          <li>Analyzed content distribution across countries, genres, ratings, and release years to derive actionable insights.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h4>Stock Market Analysis</h4>
+        <span class="tech">Python, Matplotlib, yfinance, mplfinance</span>
+        <ul>
+          <li>Collected real-time and historical stock market data using the yfinance API.</li>
+          <li>Built financial visualizations including line charts, candlestick charts, and volume analysis.</li>
+          <li>Analyzed stock price trends, moving averages, and market volatility to generate data-driven insights.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h3>Certifications</h3>
+      <div class="cert-list">
+        <span class="badge">Data Analysis with Python - IBM</span>
+        <span class="badge">Python for Data Science - IBM</span>
+        <span class="badge">SQL Mastery Certification - IT Vedant</span>
+      </div>
+    </section>
+
+    <section>
+      <h3>Leadership & Activities</h3>
+      <div class="grid-2">
+        <div class="item">
+          <h4>Head Coordinator in Project Competition</h4>
+          <p>2023-2024 | PRMITR</p>
+        </div>
+        <div class="item">
+          <h4>Aeromodelling Workshop</h4>
+          <p>2023-2024 | IIT Kanpur</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3>Soft Skills</h3>
+      <div class="soft-skills">
+        <span class="badge">Analytical Thinking</span>
+        <span class="badge">Problem Solving</span>
+        <span class="badge">Team Collaboration</span>
+        <span class="badge">Communication</span>
+        <span class="badge">Adaptability</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Rupali Ghatale | Python Developer Portfolio</p>
+    </footer>
+  </div>
+</body>
+</html>
